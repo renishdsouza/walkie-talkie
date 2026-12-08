@@ -1,3 +1,30 @@
+### Please install termux and run pkg install curl after which fetch and execute the script using this line
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/renishdsouza/walkie-talkie/main/scripts/install.sh | bash
+```
+First time: Run your installer. It installs dependencies, downloads the JAR, creates the launcher, and starts the server.
+## The server runs on port 8443. Once the server has started visit
+```bash
+https://<server-ip>:8443
+```
+Every subsequent time:
+1. Open Termux.
+2. Execute:
+```bash
+walkie-talkie
+```
+3. Wait for the Spring Boot startup messages.
+4. Keep Termux running while using the server.
+To update:
+```bash
+walkie-talkie update
+```
+
+Your update command runs the saved installer with --no-launch, so it updates the JAR without automatically starting the server.
+## Thankyou!!!
+
+
 # 📻 Walkie-Talkie Server
 
 A real-time, push-to-talk voice server that passes **live audio streams** (not recordings) between
