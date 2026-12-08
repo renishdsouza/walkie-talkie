@@ -4,7 +4,7 @@
 curl -fsSL https://raw.githubusercontent.com/renishdsouza/walkie-talkie/main/scripts/install.sh | bash
 ```
 First time: Run your installer. It installs dependencies, downloads the JAR, creates the launcher, and starts the server.
-## The server runs on port 8443. Once the server has started visit
+## The server runs on port 8443. Once the server has started visit:
 ```bash
 https://<server-ip>:8443
 ```
